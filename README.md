@@ -23,20 +23,23 @@ Data Structure
 <img width="1200" alt="Data Structure" src="https://github.com/user-attachments/assets/78604699-5be6-417c-a61c-b0e4d74191b8" />
 
 
-Tools & Technologies
+## Tools & Technologies
 
-Python — Pandas, Matplotlib, Seaborn
-SQL — SQLite (via Python sqlite3)
-Jupyter Notebook
+- **Python** — Pandas, Matplotlib, Seaborn
+- **SQL** — SQLite (via Python `sqlite3`)
+- **Jupyter Notebook**
 
+---
 
-Repository Structure
-├── olist_analysys.ipynb      # Main notebook: data cleaning, EDA, visualizations, SQL upload
+## Repository Structure
+
+```
+├── olist_analysys.ipynb      # Main notebook
 ├── olist_sql.sql             # All 10 business queries, commented
 ├── olist_presentation_v2.pptx  # Project presentation slides
 ├── screenshots/              # Chart exports used in presentation
 └── .gitignore
-
+```
 How to Run
 
 Download the Olist dataset from Kaggle and place the CSV files in the project root.
